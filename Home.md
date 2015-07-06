@@ -11,37 +11,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List href="TP_POO1_Simple_fichiers/filelist.xml">
 <link rel=Edit-Time-Data href="TP_POO1_Simple_fichiers/editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]--><!--[if gte mso 9]><xml>
- <o:DocumentProperties>
-  <o:Author>Alain Bastardie</o:Author>
-  <o:LastAuthor>devillez clement</o:LastAuthor>
-  <o:Revision>2</o:Revision>
-  <o:TotalTime>4</o:TotalTime>
-  <o:Created>2015-07-06T12:16:00Z</o:Created>
-  <o:LastSaved>2015-07-06T12:16:00Z</o:LastSaved>
-  <o:Pages>4</o:Pages>
-  <o:Words>462</o:Words>
-  <o:Characters>2541</o:Characters>
-  <o:Lines>21</o:Lines>
-  <o:Paragraphs>5</o:Paragraphs>
-  <o:CharactersWithSpaces>2998</o:CharactersWithSpaces>
-  <o:Version>15.00</o:Version>
- </o:DocumentProperties>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
-<link rel=themeData href="TP_POO1_Simple_fichiers/themedata.thmx">
-<link rel=colorSchemeMapping
-href="TP_POO1_Simple_fichiers/colorschememapping.xml">
-<!--[if gte mso 9]><xml>
+<xml>
  <w:WordDocument>
   <w:TrackMoves>false</w:TrackMoves>
   <w:TrackFormatting/>
